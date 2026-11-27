@@ -4,7 +4,7 @@ macOSのGoogle日本語入力で、指定したよみと単語の組を「抑制
 
 ## 動作環境
 
-- macOS上で動くCodexまたはClaude Code
+- macOS上で動くCodexまたはSkills対応版のClaude Code
 - 対象Macにインストール済みのGoogle日本語入力
 - 変換エンジンを直接確認する場合は Python 3 と `clang`
 
